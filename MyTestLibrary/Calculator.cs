@@ -16,6 +16,15 @@
         }
         public double Divide(double a, double b)
         {
+            double result = 0;
+            try
+            {
+               result= a / b;
+            }
+            catch (DivideByZeroException ex)
+            {
+                Console.WriteLine($"An error occurred. {ex.Message}");
+            }
             return a / b;
         }
     }
